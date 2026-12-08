@@ -1,52 +1,172 @@
-
 <!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>大相撲魂〜目指せ！大横綱〜</title>
+<title>大相撲魂〜目指せ！大横綱〜 公式サイト｜ブラウザで無料で遊べる力士育成シミュレーション</title>
+<meta name="description" content="「大相撲魂〜目指せ！大横綱〜」公開中！稽古で9つの能力を鍛え、本場所の15日間を勝ち抜いて、序ノ口から横綱を目指す力士育成シミュレーション。スマホでもパソコンでも、ブラウザで無料で遊べます。">
+<meta name="theme-color" content="#101010">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="大相撲魂〜目指せ！大横綱〜 公式サイト">
+<meta property="og:title" content="大相撲魂〜目指せ！大横綱〜｜ブラウザで無料で遊べる力士育成シミュレーション">
+<meta property="og:description" content="稽古で9つの能力を鍛え、本場所を勝ち抜いて、序ノ口から横綱へ。自分だけの力士を育てる相撲ゲーム、公開中！スマホでもパソコンでも、ブラウザで無料で遊べます。">
+<meta property="og:url" content="https://sa0610ka0307i-ai.github.io/osumo-soul-site/">
+<meta property="og:image" content="https://sa0610ka0307i-ai.github.io/osumo-soul-site/images/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="大相撲魂〜目指せ！大横綱〜 向かい合う二人の力士">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="大相撲魂〜目指せ！大横綱〜｜ブラウザで無料で遊べる力士育成シミュレーション">
+<meta name="twitter:description" content="稽古で9つの能力を鍛え、本場所を勝ち抜いて、序ノ口から横綱へ。自分だけの力士を育てる相撲ゲーム、公開中！">
+<meta name="twitter:image" content="https://sa0610ka0307i-ai.github.io/osumo-soul-site/images/ogp.jpg">
+
 <style>
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#101010;color:#f5efdf;font-family:sans-serif;line-height:1.8}
-header{padding:18px;text-align:center;color:#dfbd71;letter-spacing:3px;border-bottom:1px solid #75572b}
-.hero{min-height:560px;padding:70px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at center,#632a1b,#211512 48%,#101010 78%);border-bottom:2px solid #b48a44}
-.kicker{font-size:12px;letter-spacing:4px;color:#e7c477}
-h1{font-size:clamp(38px,10vw,60px);line-height:1.4;color:#f3d68c;text-shadow:0 3px 20px #000;margin:24px 0}
-.hero p{max-width:390px}
-.btn{display:inline-block;background:#dfbd71;color:#17120a;text-decoration:none;font-weight:bold;padding:12px 26px;margin-top:20px;border-radius:3px}
-section{max-width:720px;margin:auto;padding:48px 22px}
-h2{text-align:center;color:#e5c477;font-size:25px;margin-bottom:28px}
-.feature{background:#1c1a17;padding:18px;margin:14px 0;border-left:3px solid #b48a44}
-h3{color:#f0d18a;margin:0 0 8px}
-.notice{border:1px solid #765b30;background:#191613;padding:22px;text-align:center}
-footer{text-align:center;padding:25px;color:#a9a08f;border-top:1px solid #403526;font-size:12px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#101010;color:#f5efdf;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;line-height:1.8;overflow-wrap:anywhere}
+img{max-width:100%;height:auto;display:block}
+a{color:#f0d18a}
+.serif{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif}
+
+header{padding:14px 16px;text-align:center;color:#dfbd71;letter-spacing:3px;border-bottom:1px solid #75572b;font-size:13px;background:#0b0b0b}
+
+/* ---- いちばん上 ---- */
+.hero{position:relative;overflow:hidden;padding:56px 18px 60px;text-align:center;border-bottom:2px solid #b48a44;
+  background:#140d0a url(images/hero.webp) center 30%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(16,10,8,.55),rgba(16,10,8,.82) 55%,rgba(16,16,16,.95) 85%)}
+.hero>*{position:relative}
+.badge{display:inline-block;border:1px solid #dfbd71;color:#101010;background:#dfbd71;font-weight:bold;font-size:13px;letter-spacing:2px;padding:3px 14px;border-radius:999px}
+.kicker{margin-top:14px;font-size:11px;letter-spacing:4px;color:#e7c477}
+h1{margin:10px 0 6px;color:#f3d68c;text-shadow:0 3px 20px #000,0 0 2px #000;font-weight:700;line-height:1.25}
+h1 .main{display:block;font-size:clamp(46px,15vw,84px);letter-spacing:.06em}
+h1 .sub{display:block;font-size:clamp(19px,6vw,30px);color:#f5efdf;margin-top:8px;letter-spacing:.04em}
+.catch{font-size:clamp(16px,4.6vw,20px);margin:22px auto 4px;max-width:28em;text-shadow:0 2px 8px #000}
+.lead{color:#e7c477;font-size:14px;margin:0 auto;max-width:30em;text-shadow:0 2px 8px #000}
+
+.play{display:flex;align-items:center;justify-content:center;gap:.4em;width:100%;max-width:340px;min-height:64px;margin:26px auto 0;padding:14px 22px;
+  background:linear-gradient(#f3d68c,#c99a45);color:#17120a;text-decoration:none;font-weight:bold;font-size:22px;letter-spacing:.12em;border-radius:6px;
+  box-shadow:0 0 0 2px #17120a,0 0 0 3px #dfbd71,0 8px 24px rgba(0,0,0,.6)}
+.play:hover,.play:focus-visible{filter:brightness(1.08)}
+.play:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.play small{font-size:13px;letter-spacing:0;font-weight:normal}
+.note-free{font-size:12px;color:#c9bfa9;margin-top:10px}
+
+/* ---- 各セクション ---- */
+section{max-width:760px;margin:auto;padding:52px 18px}
+h2{text-align:center;color:#e5c477;font-size:clamp(22px,6.4vw,28px);margin:0 0 8px;letter-spacing:.1em}
+h2+.h2sub{text-align:center;color:#a9a08f;font-size:12px;letter-spacing:3px;margin:0 0 28px}
+.rule{width:60px;height:2px;background:#b48a44;margin:0 auto 26px;border:0}
+
+.cards{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:620px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:#1c1a17;padding:18px 18px 16px;border-left:3px solid #b48a44;border-radius:2px}
+.card h3{color:#f0d18a;margin:0 0 6px;font-size:18px;display:flex;gap:10px;align-items:baseline}
+.card h3 span{color:#b48a44;font-size:13px;letter-spacing:1px}
+.card p{margin:0;font-size:15px;color:#e9e1cd}
+
+.howto{display:grid;gap:14px}
+.step{background:#191613;border:1px solid #4d3c22;padding:16px 18px;border-radius:2px}
+.step h3{margin:0 0 6px;color:#f0d18a;font-size:17px}
+.step p{margin:0;font-size:15px}
+.warn{border-color:#8a6a35;background:#211a12}
+.mascot{display:flex;gap:14px;align-items:center;background:#1c1a17;border:1px solid #765b30;padding:16px;border-radius:2px;margin-top:6px}
+.mascot img{width:84px;flex:none}
+@media(max-width:380px){.mascot{flex-direction:column;text-align:center}.mascot .btn2{width:100%}}
+.mascot p{margin:0 0 10px;font-size:15px}
+.btn2{display:flex;align-items:center;justify-content:center;min-height:52px;padding:10px 16px;border:2px solid #dfbd71;color:#f3d68c;text-decoration:none;font-weight:bold;border-radius:6px;text-align:center;line-height:1.4;background:#140f09}
+.btn2:hover,.btn2:focus-visible{background:#2a2010}
+
+.links{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+@media(min-width:620px){.links{grid-template-columns:1fr 1fr}}
+.links a{display:flex;flex-direction:column;justify-content:center;min-height:60px;padding:10px 16px;background:#1c1a17;border:1px solid #4d3c22;border-left:3px solid #b48a44;text-decoration:none;color:#f5efdf;border-radius:2px}
+.links a b{color:#f0d18a}
+.links a small{color:#a9a08f;font-size:12px}
+.links a:hover,.links a:focus-visible{background:#26221c}
+
+/* ---- いちばん下 ---- */
+.final{text-align:center;padding:52px 18px 44px;border-top:2px solid #b48a44;background:radial-gradient(ellipse at 50% 30%,#632a1b,#211512 50%,#101010 80%)}
+.final img{width:120px;margin:0 auto 6px;filter:drop-shadow(0 0 18px rgba(223,189,113,.55))}
+.final p{margin:4px 0 0}
+footer{text-align:center;padding:26px 16px 34px;color:#a9a08f;border-top:1px solid #403526;font-size:13px}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-bottom:14px}
+footer nav a{color:#dfbd71;padding:6px 2px}
 </style>
 </head>
 <body>
-<header>大相撲魂　OFFICIAL SITE</header>
+<header class="serif">大相撲魂　OFFICIAL SITE</header>
 <main>
+
 <div class="hero">
-<div class="kicker">SUMO WRESTLER DEVELOPMENT GAME</div>
-<h1>大相撲魂<br>〜目指せ！大横綱〜</h1>
-<p>稽古を重ね、強くなれ。<br>本場所を勝ち抜き、最高峰の横綱へ。<br>あなたの手で、力士の人生を切り開こう。</p>
-<a class="btn" href="#about">ゲームの魅力を見る</a>
+  <span class="badge">公開中</span>
+  <div class="kicker">SUMO WRESTLER DEVELOPMENT GAME</div>
+  <h1 class="serif"><span class="main">大相撲魂</span><span class="sub">〜目指せ！大横綱〜</span></h1>
+  <a class="play" href="https://osumo-damashii-game.vercel.app/" target="_blank" rel="noopener">今すぐ遊ぶ</a>
+  <p class="note-free">無料・インストール不要</p>
+  <p class="catch serif">稽古を重ね、強くなれ。<br>本場所を勝ち抜き、最高峰の横綱へ。<br>あなたの手で、力士の人生を切り開こう。</p>
+  <p class="lead">ブラウザで無料で遊べる力士育成シミュレーション</p>
 </div>
-<section id="about">
-<h2>ゲーム紹介</h2>
-<div class="feature"><h3>01　力士を育てる</h3><p>日々の稽古で能力を鍛え、自分だけの力士を育成。</p></div>
-<div class="feature"><h3>02　本場所に挑む</h3><p>15日間の戦いを勝ち抜き、番付を上げよう。</p></div>
-<div class="feature"><h3>03　横綱への道</h3><p>出世、ライバルとの対戦、数々の試練。その先にある横綱を目指そう。</p></div>
+
+<section id="features">
+  <h2 class="serif">ゲームの特徴</h2>
+  <p class="h2sub">FEATURES</p>
+  <div class="cards">
+    <div class="card"><h3><span>01</span>力士を育てる</h3><p>精神・体力・パワー・速さ・押し・四つ・投げ・技術・体幹の9つの能力を稽古で伸ばし、自分だけの力士を育てよう。</p></div>
+    <div class="card"><h3><span>02</span>本場所に挑む</h3><p>15日間の取組を実況で見守り、勝ち越しや優勝を目指す。一番一番に一喜一憂しよう。</p></div>
+    <div class="card"><h3><span>03</span>番付を駆け上がる</h3><p>序ノ口から横綱まで。実績を積み重ねて出世し、最高位をつかみ取れ。</p></div>
+    <div class="card"><h3><span>04</span>45の相撲部屋</h3><p>5つの一門・45の相撲部屋から、入門する部屋を選ぼう。どの部屋を選んでも能力は変わらないので、好きな部屋でどうぞ。</p></div>
+    <div class="card"><h3><span>05</span>歴代記録を残す</h3><p>幕内優勝回数や連勝など、実際の大相撲の大記録と自分の力士を比べられる。ゲームの中の歴代優勝者や横綱・大関も記録に残る。</p></div>
+    <div class="card"><h3><span>06</span>ネットランキング</h3><p>引退した力士を登録して、ほかのプレイヤーの力士と記録を競おう。</p></div>
+  </div>
 </section>
-<section>
-<h2>開発情報</h2>
-<div class="notice"><strong>現在、開発中！</strong><p>相撲好きの個人開発者が情熱を込めて制作しています。</p><p>公開日などは決まり次第お知らせします。</p></div>
+
+<section id="howto">
+  <h2 class="serif">遊び方</h2>
+  <p class="h2sub">HOW TO PLAY</p>
+  <div class="howto">
+    <div class="step"><h3>ブラウザですぐ遊べる</h3><p>スマホでもパソコンでも、ブラウザで開くだけ。インストールは不要です。</p></div>
+    <div class="step"><h3>ホーム画面に追加するとアプリのように</h3><p>Safari や Chrome でゲームを開き、「ホーム画面に追加」すると、アプリのようにホーム画面から遊べます。</p></div>
+    <div class="step warn"><h3>セーブはブラウザごとに保存されます</h3><p>いつも同じブラウザで遊んでください。X などのアプリの中で開くと、Safari や Chrome とは別のセーブになります。</p></div>
+    <div class="mascot">
+      <img src="images/mascot.webp" width="240" height="318" alt="大相撲魂のマスコット力士" loading="lazy">
+      <div>
+        <p>能力の伸ばし方、番付や取組のしくみなど、もっと詳しい遊び方は note の攻略ガイドで紹介しています。</p>
+        <a class="btn2" href="https://note.com/sa0610/n/n69057ded3cd1" target="_blank" rel="noopener">詳しい遊び方は note 攻略ガイドへ<br>（一部有料）</a>
+      </div>
+    </div>
+  </div>
 </section>
-<section>
-<h2>最新情報</h2>
-<p style="text-align:center">ゲームの最新情報や開発の進捗をお楽しみに！</p>
+
+<section id="links">
+  <h2 class="serif">リンク</h2>
+  <p class="h2sub">LINKS</p>
+  <ul class="links">
+    <li><a href="https://osumo-damashii-game.vercel.app/" target="_blank" rel="noopener"><b>ゲームで遊ぶ</b><small>osumo-damashii-game.vercel.app</small></a></li>
+    <li><a href="https://note.com/sa0610/n/n69057ded3cd1" target="_blank" rel="noopener"><b>note 攻略ガイド（一部有料）</b><small>詳しい遊び方・しくみの解説</small></a></li>
+    <li><a href="https://x.com/PdokBweEK485601" target="_blank" rel="noopener"><b>公式X</b><small>最新情報はこちら</small></a></li>
+    <li><a href="https://forms.gle/AP33Esh7uNuufPj1A" target="_blank" rel="noopener"><b>ご意見・ご感想</b><small>フォームからお寄せください</small></a></li>
+  </ul>
 </section>
+
+<div class="final">
+  <img src="images/rikishi.webp" width="292" height="417" alt="" loading="lazy">
+  <p class="serif" style="font-size:clamp(18px,5.4vw,24px);color:#f3d68c">さあ、土俵へ。目指すは大横綱。</p>
+  <a class="play" href="https://osumo-damashii-game.vercel.app/" target="_blank" rel="noopener">今すぐ遊ぶ</a>
+  <p class="note-free">無料・インストール不要</p>
+</div>
 </main>
-<footer>大相撲魂〜目指せ！大横綱〜<br>© 2026 大相撲魂 Project</footer>
+
+<footer>
+  <nav aria-label="リンク">
+    <a href="https://osumo-damashii-game.vercel.app/" target="_blank" rel="noopener">ゲーム</a>
+    <a href="https://note.com/sa0610/n/n69057ded3cd1" target="_blank" rel="noopener">note 攻略ガイド（一部有料）</a>
+    <a href="https://x.com/PdokBweEK485601" target="_blank" rel="noopener">公式X</a>
+    <a href="https://forms.gle/AP33Esh7uNuufPj1A" target="_blank" rel="noopener">ご意見・ご感想</a>
+  </nav>
+  <div class="serif">大相撲魂〜目指せ！大横綱〜</div>
+  <div>© 2026 大相撲魂部屋</div>
+</footer>
 </body>
 </html>
